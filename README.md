@@ -112,3 +112,6 @@ Easy4PTK natively supports multi-threaded processing, which can significantly sp
 
 ## Contact Authors
 All the libaries and softwares in this toolbox are coded by Zhuojun Jiang, Zeen Yang, Wenjing Huang, Chuang Qian from Wuhan University of Technology. Any commends or bug reports are welcomed by sending email to its0122112380219@163.com. 
+
+## Cite Information
+This work is already online in Measurement Science and Technology. More theoretical details about the tool box can be found in  [[https://iopscience.iop.org/article/10.1088/1361-6501/aebdb4]](https://iopscience.iop.org/article/10.1088/1361-6501/aebdb4))
